@@ -27,6 +27,27 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "emerald-land-group",
+    title: "A cash-offer site that makes selling land simple",
+    client: "Emerald Land Group",
+    domain: "emeraldlandgroup.com",
+    trade: "Land acquisition",
+    year: 2026,
+    summary:
+      "A cash-offer site for a land-buying company: a \"Get My Cash Offer\" button and click-to-call up front, a simple three-step process, a side-by-side comparison with listing through an agent, owner testimonials, and straight answers to common landowner questions.",
+    highlights: [
+      "Make it easy to request a cash offer, by form or by phone",
+      "Explain how selling works in three simple steps",
+      "Build trust with owner testimonials and straight answers",
+    ],
+    services: ["Design", "Development"],
+    screenshot: "/work/emerald-land-group.webp",
+    fullPage: "/work/emerald-land-group-full.webp",
+    accent: "#087858",
+    results: [],
+    liveUrl: "https://emeraldlandgroup.com/",
+  },
+  {
     slug: "jl-onyx",
     title: "A booking-first site for a premium ride",
     client: "JL Onyx",
@@ -149,4 +170,4 @@ export const projects: Project[] = [
  * How many "Coming soon" placeholder cards to show alongside real projects
  * (on the homepage and /work) until more real client work is added.
  */
-export const comingSoonSlots = 3;
+export const comingSoonSlots = 2;
