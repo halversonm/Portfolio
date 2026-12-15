@@ -50,7 +50,7 @@ export const packages = [
     name: "Full Service (recommended)",
     price: "$1000 creation fee + $150 a month",
     fit: "You don't want to worry about hosting or updates, let me handle them for you.",
-    points: ["Fully custom website, built for your business", "Website hosting", "Uptime monitoring — your site is checked every 5 minutes", "Launch & SEO report", "Monthly website report — visitors, Google search, speed, and uptime", "Ongoing monthly support — I handle any needed maintenance and bug fixes for you", "Up to 3 simple updates per month (each typically under 30 minutes); larger requests quoted separately", "Every request answered within 24 hours", "No committment, cancel anytime"],
+    points: ["Fully custom website, built for your business", "Website hosting", "Uptime monitoring — your site is checked every 5 minutes", "Launch & SEO report", "Monthly Analytics and Performance Report — visitors, Google search, speed, and uptime", "Ongoing monthly support — I handle any needed maintenance and bug fixes for you", "Up to 3 simple updates per month (each typically under 30 minutes); larger requests quoted separately", "Every request answered within 24 hours", "No committment, cancel anytime"],
     featured: true,
   },
   {
