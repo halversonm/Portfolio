@@ -42,21 +42,23 @@ export const services: Service[] = [
 export const packages = [
   {
     name: "Website Only",
-    price: "$1,500",
+    price: "$2,500",
     fit: "You're comfortable handling your own hosting and updates — I just build the site. ",
-    points: ["Fully custom website, built for your business", "Launch & SEO report"],
+    points: ["Fully custom website, built for your business", "Deployment and handoff: I assist with getting your site live on your hosting account and connecting your domain.", "Launch & SEO report"],
+    note: "Heads up: there's no editor for making changes after launch. Updates mean hiring a developer, or I can quote changes separately.",
   },
   {
     name: "Full Service (recommended)",
-    price: "$1000 creation fee + $150 a month",
+    price: "$1,000 creation fee + $150 a month",
     fit: "You don't want to worry about hosting or updates, let me handle them for you.",
-    points: ["Fully custom website, built for your business", "Website hosting", "Uptime monitoring — your site is checked every 5 minutes", "Launch & SEO report", "Monthly Analytics and Performance Report — visitors, Google search, speed, and uptime", "Ongoing monthly support — I handle any needed maintenance and bug fixes for you", "Up to 3 simple updates per month (each typically under 30 minutes); larger requests quoted separately", "Every request answered within 24 hours", "No committment, cancel anytime"],
+    points: ["Fully custom website, built for your business", "I host your website for you", "Uptime monitoring — your site is checked every 5 minutes", "Launch & SEO report", "Monthly Analytics and Performance Report — visitors, Google search, speed, and uptime", "Ongoing monthly support — I handle any needed maintenance and bug fixes for you", "Up to 3 simple updates per month (each typically under 30 minutes); larger requests quoted separately", "Every request answered within 24 hours", "No commitment, cancel anytime"],
     featured: true,
   },
   {
     name: "Need Something Bigger?",
     price: "Custom Quote",
-    fit: "Does your website require more beyond what the standard packages offer? Reach out and we'll talk through what you need and put together a custom quote.",
+    fit: "Does your website require more than what the standard packages offer? Reach out and we'll talk through what you need and put together a custom quote.",
+    examples: ["An online store or online payments", "Customer accounts or logins", "Calculators or multi-step booking", "A blog or regularly updated content", "More than 10 pages (example: large product catalogs)"],
     points: ["Scoped around your specific needs", "Fixed price before any work starts", "No obligation — just a conversation"],
     contactCta: true,
   },
